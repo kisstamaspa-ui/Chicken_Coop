@@ -1,0 +1,6 @@
+
+purple driver modul with heat sink(ERU md20b)
+https://www.pololu.com/product/2133
+
+driver adapter 
+https://variometrum.hu/hu/foglalat-a4988-es-dr8825-vezerlokhoz
